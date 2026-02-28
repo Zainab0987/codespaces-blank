@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Responsive Image Slider</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <section class="slider" aria-label="Image Slider" id="slider">
+      <div class="slides">
+        <!-- Slide 1 -->
+        <figure class="slide" data-index="0">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=1" alt="Ocean at sunset">
+          <figcaption class="caption">Ocean at sunset — Serene coastal view</figcaption>
+        </figure>
+        <!-- Slide 2 -->
+        <figure class="slide" data-index="1">
+          <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=2" alt="Forest path">
+          <figcaption class="caption">Forest path — Walk among the trees</figcaption>
+        </figure>
+        <!-- Slide 3 -->
+        <figure class="slide" data-index="2">
+          <img src="https://images.unsplash.com/photo-1470770903676-69b98201ea1c?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=3" alt="Mountain skyline">
+          <figcaption class="caption">Mountain skyline — Peaks above the clouds</figcaption>
+        </figure>
+        <!-- Slide 4 -->
+        <figure class="slide" data-index="3">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=4" alt="City lights at night">
+          <figcaption class="caption">City lights — Urban nightscape</figcaption>
+        </figure>
+      </div>
+
+      <!-- Navigation buttons -->
+      <button class="nav prev" aria-label="Previous slide" id="prev">&#10094;</button>
+      <button class="nav next" aria-label="Next slide" id="next">&#10095;</button>
+
+      <!-- Dots navigation -->
+      <div class="dots" id="dots" role="tablist" aria-label="Slide dots"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
